@@ -50,3 +50,13 @@ Aaj maine Python ke core fundamental concepts seekhe aur practice kiye:
 
 5. **Comments (`#`):**
    - Code ke beech notes likhne ke liye jo Python ignore karta hai.
+
+ # 📅 day 4:🐍 Python Learning Journey  
+### key learnings
+-Today i learn number and calculation , airthmetic operators, and talking number input from users.
+1. `int` : (poora number hota hai , like 10,5,6,-5)`float` : decimal number hota hai , like 2.3, 0.7
+2. **basic operators:** `+` (add) , `-` (minus), `/` (divide- isme answer hamesha decimals mai aata hai means `float` mai) `*` (multiply).
+3. **Special operators:** `//` (floor division- yee bina decimal ke answer aata hai) `%`(modulus- yee divide ke daab bacha hua part reminder deta hai) `**`(power- number ko khud se kitni bar multiply krna hai , like 6**2= 36)
+4. **User input with `int()`:** `input()`always text (`str`)leta hai , isliye calculation krne ke liye `int()`lena hota hai input ke baad like, `a = int(a)` laga kr usse number mai convert kr dete hain.
+*Code file:* `day04_number_and-calculation.py`
+
