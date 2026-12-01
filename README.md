@@ -60,3 +60,17 @@ Aaj maine Python ke core fundamental concepts seekhe aur practice kiye:
 4. **User input with `int()`:** `input()`always text (`str`)leta hai , isliye calculation krne ke liye `int()`lena hota hai input ke baad like, `a = int(a)` laga kr usse number mai convert kr dete hain.
 *Code file:* `day04_number_and-calculation.py`
 
+# 📅 Day 5: Python Learning Journey
+Today i practiced making a shopping and finding errors in python.
+(**`shopping bill`**): first every item ks total bill nikala like, total = price * quantity
+then, saree item ke total ko appas mai add (+)kr kr final bill ready ho gaya .
+(**`debugging`**): (Name error , type error & syntax error)
+1.  name error tab aata hai jab , variable ka naam galat yaa undefined ho..**`like example`** `total = price * quantity  print(totel)` 
+2. `Type error:` incomptible data ke saath operation ho `example`- `age = "20" result = age + 5`
+3. `Syntax error:` code likhne ke rules mai mstake `example` - price = 100
+quantity = 2
+total = price * quantity
+print("Total:", total
+(**`String multiplication:`**) 
+"5" * 2 krne se 2 times 5likh jata hai means `"5" *2 = 55`
+*Code file:* `day05_shopping-and_debugging .py`
