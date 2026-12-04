@@ -74,3 +74,21 @@ print("Total:", total
 (**`String multiplication:`**) 
 "5" * 2 krne se 2 times 5likh jata hai means `"5" *2 = 55`
 *Code file:* `day05_shopping-and_debugging .py`
+
+# 📅 Day 6: Data Types & Type Conversion Practice
+
+Today I practiced numbers, strings, type conversion (`int()`, `float()`, `round()`), and common errors in Python.
+
+### 📌 Key Learnings
+
+* **Addition vs String Concatenation:** Numbers (`5 + 5 = 10`) add hote hain, jabki quoted numbers/strings (`"5" + "5" = "55"`) aapas mein jud jaate hain.
+* **String Repetition:** `"Hi" * 3` karne se string 3 baar repeat hoti hai (`HiHiHi`).
+* **Type Conversion (`int()` & `float()`):**
+  1. `int("10")` string ko whole number (`10`) mein badalta hai.
+  2. `float("10.5")` string ko decimal number (`10.5`) mein badalta hai.
+  3. Decimal par `int(12.9)` lagane se decimal hat jaata hai (`12`), jabki `round(12.9)` nearest whole number deta hai (`13`).
+* **Errors Practiced (`ValueError` & `TypeError`):**
+  1. `ValueError` tab aata hai jab conversion ke liye galat value di jaye—jaise `int("15.5")` ya `int("hello")`.
+  2. `TypeError` tab aata hai jab alag-alag data types ko milaya jaye—jaise `"10" + 5`.
+
+*Code file:* `day06_data_types_practice.py`
